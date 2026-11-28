@@ -30,7 +30,7 @@ ht-degree: 0%
 
 # Übersicht über Eingabehilfen
 
-Erfahren Sie, wie Sie barrierefreie PDF-Dateien erstellen. Die Bandbreite der Tutorials in dieser Reihe reicht von den Grundlagen des Tags bis hin zum Arbeiten mit Formularen. Diese Serie ist jetzt im [Kursformat](https://experienceleague.adobe.com/en/courses/acr-pdf-accessibility-essentials) auf dem Experience League verfügbar.
+Erfahren Sie, wie Sie barrierefreie PDF-Dateien erstellen. Die Bandbreite der Tutorials in dieser Reihe reicht von den Grundlagen des Tags bis hin zum Arbeiten mit Formularen. Diese Serie ist jetzt im [Kursformat](https://experienceleague.adobe.com/de/courses/acr-pdf-accessibility-essentials) auf dem Experience League verfügbar.
 
 ## Neue Funktionen
 
