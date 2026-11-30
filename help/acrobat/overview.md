@@ -26,11 +26,9 @@ topic_v2:
     internal-label: Security
 source-git-commit: 16e9e75c155262868c06ed67573c26b6cd3e30e1
 workflow-type: tm+mt
-source-wordcount: 901
-ht-degree: 1%
-
+source-wordcount: '901'
+ht-degree: 3%
 ---
-
 # Tutorials zu Acrobat
 
 Mit Adobe Acrobat, einer Lösung von Adobe Document Cloud, kannst du PDF-Dokumente konvertieren, bearbeiten, weitergeben und elektronisch unterzeichnen. Hier finden Sie eine Vielzahl von Lernerlebnissen, die sowohl Anfänger als auch Fortgeschrittene schnell auf den neuesten Stand bringen.
@@ -157,7 +155,7 @@ Mit Adobe Acrobat, einer Lösung von Adobe Document Cloud, kannst du PDF-Dokumen
                     <p class="headline is-size-6 has-text-weight-bold">
                         <a href="https://experienceleague.adobe.com/en/docs/document-cloud-learn/acrobat-learning/analyser/analyser-overview" target="_self" rel="referrer" title="Erste Schritte">Analyzer in Acrobat Studio</a>
                     </p>
-                    <p class="is-size-6">Erfahren Sie, wie Analyzer in Acrobat Studio Ihnen hilft, strukturierte, zitierte Daten aus großen Dokumentmengen herauszuziehen.</p>
+                    <p class="is-size-6">Erfahre, wie du mit Analyzer in Acrobat Studio strukturierte Daten mit Quellenangaben aus großen Dokumentmengen extrahierst</p>
                 </div>
                 <a href="https://experienceleague.adobe.com/en/docs/document-cloud-learn/acrobat-learning/analyser/analyser-overview" target="_self" rel="referrer" class="spectrum-Button spectrum-Button--outline spectrum-Button--primary spectrum-Button--sizeM" style="align-self: flex-start; margin-top: 1rem;">
                     <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">Entdecken</span>

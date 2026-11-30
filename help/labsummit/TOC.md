@@ -11,17 +11,15 @@ feature-set: Document Cloud
 role: User
 source-git-commit: 5b02a6316890f5b322fba3f693ce1cbe322dc669
 workflow-type: tm+mt
-source-wordcount: '49'
+source-wordcount: '52'
 ht-degree: 0%
-
 ---
-
 
 # Digitale Erlebnisse mit Adobe Document Cloud {#lab719}
 
-+ [Lab-Übersicht und -Einführung](overview.md)
++ [Labor - Übersicht und Einführung](overview.md)
 + Digitale Erlebnisse mit Adobe Document Cloud {#gsd}
-   + [Digitale Erlebnisse mit Adobe Document Cloud](gsd.md)
-   + [Beispiel 1: Scannen beliebiger Formulare](scan.md)
-   + [Beispiel 2: Formulare ausfüllen und unterschreiben](fillsign.md)
-   + [Beispiel 3: Freigeben von PDF-Dateien und Online-Überprüfung](review.md)
+  + [Digitale Erlebnisse mit Adobe Document Cloud](gsd.md)
+  + [Beispiel 1: Beliebiges Formular scannen](scan.md)
+  + [Beispiel 2: Formulare ausfüllen und unterschreiben.](fillsign.md)
+  + [Beispiel 3: PDF-Dateien freigeben und online überprüfen](review.md)
