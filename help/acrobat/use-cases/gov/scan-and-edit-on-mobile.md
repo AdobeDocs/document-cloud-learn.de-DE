@@ -20,4 +20,4 @@ Erfahren Sie, wie Sie mit Adobe Scan und Acrobat Reader Mobile Apps arbeiten kö
 
 ## Tipp #5 - Scannen und Bearbeiten auf einem Mobilgerät (1:43)
 
->[!VIDEO](https://video.tv.adobe.com/v/34511?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3509497?captions=ger&quality=12&learn=on&hidetitle=true)

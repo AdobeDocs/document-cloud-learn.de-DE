@@ -19,6 +19,6 @@ Irgendwann muss jeder [Formulare ausfüllen](https://www.adobe.com/de/acrobat/on
 
 ## Tipp #4 - Arbeiten mit Formularen und Signaturen (7:03)
 
->[!VIDEO](https://video.tv.adobe.com/v/34512?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3509617?captions=ger&quality=12&learn=on&hidetitle=true)
 
 [Gehen Sie zu Tipp #5 - Auf Mobilgeräten scannen und bearbeiten](scan-and-edit-on-mobile.md)

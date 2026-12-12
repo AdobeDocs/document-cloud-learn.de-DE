@@ -20,6 +20,6 @@ Erstellen Sie einfache und mühelose Workflows für die Zusammenarbeit an Dokume
 
 ## Tipp #2 - Zusammenarbeit an Dokumenten (2:03)
 
->[!VIDEO](https://video.tv.adobe.com/v/34509?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3509504?captions=ger&quality=12&learn=on&hidetitle=true)
 
 [Tipp #3: Digitale Protect-Dokumente.](protect-digital-documents.md)

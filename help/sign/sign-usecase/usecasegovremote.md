@@ -30,7 +30,7 @@ ht-degree: 0%
 
 Nutzt elektronische Unterschriften und Web-Konferenzen zusammen, um die Beantragung von Haftbefehlen durch Richter zu beschleunigen und zu sichern.
 
->[!VIDEO](https://video.tv.adobe.com/v/33813?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3509546?captions=ger&quality=12&learn=on&hidetitle=true)
 
 Wählen Sie diese Option, um ein schrittweises PDF-Rezept für eine Remote-Garantieanforderung herunterzuladen oder zu öffnen.
 
