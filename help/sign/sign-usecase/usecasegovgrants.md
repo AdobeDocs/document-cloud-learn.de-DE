@@ -16,7 +16,7 @@ ht-degree: 0%
 
 Bieten Sie Unternehmen schnellen Support, indem Sie Selfservice-Zugriff auf Antragsformulare für Zuschüsse, Darlehen und Steuerstundung gewähren. Erfahren Sie, wie Sie ein Online-Webformular erstellen, das ausgefüllt **und** signiert werden kann, ohne etwas zu drucken oder per E-Mail zu versenden.
 
->[!VIDEO](https://video.tv.adobe.com/v/33810?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3509591?captions=ger&quality=12&learn=on&hidetitle=true)
 
 Wählen Sie diese Option, um eine schrittweise PDF-Rezeptur für Unternehmenszuschüsse und -darlehen herunterzuladen oder zu öffnen.
 

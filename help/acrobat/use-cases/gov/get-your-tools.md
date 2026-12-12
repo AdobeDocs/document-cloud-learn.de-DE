@@ -19,6 +19,6 @@ Der erste Schritt, um von überall aus zu arbeiten, besteht darin, Ihre Acrobat-
 
 ## Tipp #1 - Tools abrufen (2:59)
 
->[!VIDEO](https://video.tv.adobe.com/v/34290?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3509636?captions=ger&quality=12&learn=on&hidetitle=true)
 
 [Gehen Sie zu #2 - Zusammenarbeit an Dokumenten](collaborate-on-documents.md)

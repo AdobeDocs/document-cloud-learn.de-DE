@@ -17,4 +17,4 @@ ht-degree: 0%
 
 Lerne, wie du die Tools in Acrobat und den dazugehörigen Apps für die Arbeit von überall aus nutzen kannst.
 
->[!VIDEO](https://video.tv.adobe.com/v/34200?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3509690?captions=ger&quality=12&learn=on&hidetitle=true)
